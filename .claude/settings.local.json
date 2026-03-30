@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(command -v bun)",
+      "Bash(mdfind \"kMDItemDisplayName == ''''node''''\")",
+      "Read(//usr/local/n/versions/**)",
+      "Read(//usr/local/**)"
+    ]
+  }
+}
